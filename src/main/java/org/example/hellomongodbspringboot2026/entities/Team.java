@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Data
-@Document(collection = "equipos")
+@Document(collection = "teams")
 public class Team {
     @Id
     private String _id;
